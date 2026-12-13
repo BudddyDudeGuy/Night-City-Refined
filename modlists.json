@@ -20,7 +20,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/BudddyDudeGuy/Night-City-Refined/main/Images/gallery-card.webp",
       "readme": "https://github.com/BudddyDudeGuy/Night-City-Refined/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Night City Refined.wabbajack_5bbc513c-3fcb-4a61-91e4-5fecddde7b55",
+      "download": "https://authored-files.wabbajack.org/Night City Refined.wabbajack_a8478915-f3ce-4809-b28a-2082813ac927",
       "machineURL": "NightCityRefined",
       "discordURL": "https://discord.gg/teNx8uBpXt",
       "websiteURL": "https://github.com/BudddyDudeGuy/Night-City-Refined",
@@ -32,17 +32,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "pS4kJotPaIo=",
-      "Size": 6129510,
-      "NumberOfArchives": 569,
-      "SizeOfArchives": 6048246459,
-      "NumberOfInstalledFiles": 8668,
-      "SizeOfInstalledFiles": 7151022313,
-      "TotalSize": 13199268772
+      "Hash": "v1MQitBA2/8=",
+      "Size": 4872989,
+      "NumberOfArchives": 624,
+      "SizeOfArchives": 6318275902,
+      "NumberOfInstalledFiles": 9271,
+      "SizeOfInstalledFiles": 7455575349,
+      "TotalSize": 13773851251
     },
-    "version": "1.3.3",
+    "version": "1.3.4",
     "dateCreated": "2026-09-25T03:40:22Z",
-    "dateUpdated": "2026-11-11T19:31:13.0000000Z",
+    "dateUpdated": "2026-12-13T04:06:51.0000000Z",
     "repositoryName": ""
   }
 ]
