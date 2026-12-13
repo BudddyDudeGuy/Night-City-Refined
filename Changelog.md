@@ -16,12 +16,195 @@
 
 | Series | Versions |
 |:-:|:--|
-| **1.3** | [1.3.3](#version-133) · [1.3.2](#version-132) · [1.3.1](#version-131) · [1.3.0](#version-130) |
+| **1.3** | [1.3.4](#version-134) · [1.3.3](#version-133) · [1.3.2](#version-132) · [1.3.1](#version-131) · [1.3.0](#version-130) |
 | **1.2** | [1.2.8](#version-128) · [1.2.7](#version-127) · [1.2.6](#version-126) · [1.2.5](#version-125) · [1.2.4](#version-124) · [1.2.3](#version-123) · [1.2.2](#version-122) · [1.2.1](#version-121) · [1.2.0](#version-120) |
 | **1.1** | [1.1.9](#version-119) · [1.1.8](#version-118) · [1.1.7](#version-117) · [1.1.6](#version-116) · [1.1.5](#version-115) · [1.1.4](#version-114) · [1.1.3](#version-113) · [1.1.2](#version-112) · [1.1.1](#version-111) · [1.1.0](#version-110) |
 | **1.0** | [1.0.8](#version-108) · [1.0.7](#version-107) · [1.0.6](#version-106) · [1.0.5](#version-105) · [1.0.4](#version-104) · [1.0.3](#version-103) · [1.0.2](#version-102) · [1.0.1](#version-101) · [1.0.0](#version-100) |
 
 ---
+
+<a id="134"></a>
+## Version 1.3.4
+
+![Save Compatible](https://img.shields.io/badge/Save-Compatible-brightgreen) ![Released](https://img.shields.io/badge/Released-December_12,_2026-lightgrey)
+> New driving, 60+ new fixes and immersion mods, and everything updated for 2.5.
+
+- Still for game version 2.5. Don't update the game to 2.51 yet: most of the frameworks aren't ready for it. We'll move over as soon as they are.
+- Driving is now built around Vehicle Handling Redux, set up the way its author recommends (with Authentic Shift and Surface Type Expansion). It feels a lot better. General Vehicle Fixes, Nulled Drive Helpers and Enhanceed Car Physics are gone, since Vehicle Handling Redux replaces them. The game's Steering Sensitivity setting is now the main knob: about 50 on a gamepad, 10 to 35 on keyboard.
+- Big updates across the list, over 80 mods: guns got an overhaul (Weapon Mods Improved 2.0 lets most weapon mods fit every ranged weapon and rebalances them all, Weapons Improved is rewritten), combat AI is smarter (Much Better AI 3.31: smoother movement, better cover and aim), rain now comes with real water (Torrent), crowds talk a lot more (Crowd Voice Unlocked adds about 900 street lines), and Ultra Plus and Nova City 2 got big updates too.
+
+#### Gameplay
+- Added First Equip And Reload Variety - Core ([link](https://www.nexusmods.com/cyberpunk2077/mods/40759)): weapons get varied first equip and reload animations (handguns for now).
+- Added First Equip And Reload Variety - Handguns ([link](https://www.nexusmods.com/cyberpunk2077/mods/40763)).
+- Added Hold To Inspect ([link](https://www.nexusmods.com/cyberpunk2077/mods/40410)): hold Holster to inspect your drawn weapon.
+- Added Immersive Grenade Bounce ([link](https://www.nexusmods.com/cyberpunk2077/mods/40651)): grenades bounce and sound different on every surface.
+- Added Immersive Highlight ([link](https://www.nexusmods.com/cyberpunk2077/mods/39293)): scanned enemies, devices and items get an outline instead of the full red or yellow glow. Quest targets stay vanilla.
+- Added Immersive Knockdown ([link](https://www.nexusmods.com/cyberpunk2077/mods/37600)): knocked down in mid-air, V stays down until hitting the ground. Barbed wire cuts and electric wire shocks.
+- Added Non-Lethal Dumpsters ([link](https://www.nexusmods.com/cyberpunk2077/mods/40656)): dumpsters no longer say they're lethal.
+- Added Sprint Toggle Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/32341)): toggle sprint really toggles.
+- Updated Enemy Rarity Fixes - Hp Tweaks (Weapons Improved) ([link](https://www.nexusmods.com/cyberpunk2077/mods/30958)).
+- Updated Enemy Rarity Fixes Improved ([link](https://www.nexusmods.com/cyberpunk2077/mods/30958)).
+- Updated Enhanced Craft ([link](https://www.nexusmods.com/cyberpunk2077/mods/4378)).
+- Updated Enhanced Kerenzikov - Vanilla ([link](https://www.nexusmods.com/cyberpunk2077/mods/24146)).
+- Updated Iconic Boar Carver ([link](https://www.nexusmods.com/cyberpunk2077/mods/36413)).
+- Updated Much Better AI ([link](https://www.nexusmods.com/cyberpunk2077/mods/31402)).
+- Updated Reset Attributes always available ([link](https://www.nexusmods.com/cyberpunk2077/mods/9240)).
+- Updated Stealthrunner - Stealth Gameplay Expansion ([link](https://www.nexusmods.com/cyberpunk2077/mods/7616)).
+- Updated Step Up Anywhere ([link](https://www.nexusmods.com/cyberpunk2077/mods/33052)).
+- Updated Time Dilation Overhaul ([link](https://www.nexusmods.com/cyberpunk2077/mods/4931)).
+- Updated Weapon Mods Improved ([link](https://www.nexusmods.com/cyberpunk2077/mods/21127)).
+- Updated Weapon Muzzles Improved ([link](https://www.nexusmods.com/cyberpunk2077/mods/20970)).
+- Updated Weapon Suppressors Improved ([link](https://www.nexusmods.com/cyberpunk2077/mods/20926)).
+- Updated Weapons Improved ([link](https://www.nexusmods.com/cyberpunk2077/mods/22741)).
+
+#### Immersion
+- Added 3D Fish Replacer ([link](https://www.nexusmods.com/cyberpunk2077/mods/39354)): real 3D fish instead of flat 2D ones, Judy's apartment included.
+- Added City Turrets Unlocked ([link](https://www.nexusmods.com/cyberpunk2077/mods/38400)): police turrets open fire again at 4 and 5 stars.
+- Added Freight Trains Unlocked ([link](https://www.nexusmods.com/cyberpunk2077/mods/39532)): the game's own freight train runs across the Badlands.
+- Added Immersive Romance Vehicle Arrivals ([link](https://www.nexusmods.com/cyberpunk2077/mods/38764)): your partner's car is parked outside V's apartment during hangouts.
+- Added Immersive Vending Machines ([link](https://www.nexusmods.com/cyberpunk2077/mods/41122)): animated ads on vending machines, and food and drinks that match them.
+- Added NCPD Prevention Police Enhancement ([link](https://www.nexusmods.com/cyberpunk2077/mods/9863)): back, now without REDmod.
+- Added Night City Birds ([link](https://www.nexusmods.com/cyberpunk2077/mods/40224)): flocks of birds that scatter when you shoot, honk or crash.
+- Updated Crowd Voice Unlocked ([link](https://www.nexusmods.com/cyberpunk2077/mods/36527)).
+- Updated HD pack - Lizzies Braindance ([link](https://www.nexusmods.com/cyberpunk2077/mods/11077)).
+- Updated Immersive Audio Distance ([link](https://www.nexusmods.com/cyberpunk2077/mods/36809)).
+- Updated Improved Aldecaldos Camp ([link](https://www.nexusmods.com/cyberpunk2077/mods/13821)).
+- Updated Kiroshi Optics - Deep Scan Protocol ([link](https://www.nexusmods.com/cyberpunk2077/mods/27018)).
+- Updated Lizzie's Braindances ([link](https://www.nexusmods.com/cyberpunk2077/mods/11077)).
+- Updated Say Something Damn It ([link](https://www.nexusmods.com/cyberpunk2077/mods/22228)).
+- Updated V For Vibrant ([link](https://www.nexusmods.com/cyberpunk2077/mods/30658)).
+
+#### Quests & Story
+- Added Ask Padre about Dex - Dialogue Restored ([link](https://www.nexusmods.com/cyberpunk2077/mods/38170)): restores the Streetkid dialogue with Padre about Dex.
+- Added Missing Persons Read Shard Add-On ([link](https://www.nexusmods.com/cyberpunk2077/mods/9018)): read the requested shards with one button.
+- Added Pacifica Typhoon Read Shard Add-On ([link](https://www.nexusmods.com/cyberpunk2077/mods/12871)): read the requested shards with one button.
+- Added The Moth Unlocked ([link](https://www.nexusmods.com/cyberpunk2077/mods/38234)): The Moth's door and windows open again.
+
+#### Driving
+- Removed Enhanceed Car Physics ([link](https://www.nexusmods.com/cyberpunk2077/mods/14454)): replaced by Vehicle Handling Redux.
+- Removed General Vehicle Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/31813)): replaced by Vehicle Handling Redux.
+- Removed Nulled Drive Helpers ([link](https://www.nexusmods.com/cyberpunk2077/mods/30908)): built into Vehicle Handling Redux.
+- Added Authentic Shift ([link](https://www.nexusmods.com/cyberpunk2077/mods/6823)): realistic engine and gear shift sounds, part of the Vehicle Handling Redux setup.
+- Added Surface Type Expansion Fine Tune - TweakXL ([link](https://www.nexusmods.com/cyberpunk2077/mods/26332)): dirt, mud, grass, sand and asphalt each drive differently, part of the Vehicle Handling Redux setup.
+- Added Vehicle Handling Redux ([link](https://www.nexusmods.com/cyberpunk2077/mods/33749)): fixes and improvements to car and bike handling, replaces General Vehicle Fixes and Nulled Drive Helpers.
+- Updated No Camera Auto Centering - TPP ([link](https://www.nexusmods.com/cyberpunk2077/mods/2169)).
+
+#### Vehicles
+- Added NPCs use Turn Signals ([link](https://www.nexusmods.com/cyberpunk2077/mods/38948)).
+- Updated Night City Traffic Overhaul ([link](https://www.nexusmods.com/cyberpunk2077/mods/25552)).
+- Updated Spawned NPC Post Combat Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/32862)).
+
+#### HUD & UI
+- Added ReWIRE ([link](https://www.nexusmods.com/cyberpunk2077/mods/36560)): raw mouse input for snappier menus.
+- Added Readable Shards ([link](https://www.nexusmods.com/cyberpunk2077/mods/31789)): easier to read shards.
+- Added Status Effect HUD Unlocked ([link](https://www.nexusmods.com/cyberpunk2077/mods/39105)): your active buffs and debuffs show as a row of icons on the HUD, then fade out after 3 seconds.
+- Updated Custom Quickslots ([link](https://www.nexusmods.com/cyberpunk2077/mods/3096)).
+- Updated Inventory Adjustments Hub ([link](https://www.nexusmods.com/cyberpunk2077/mods/19632)).
+- Updated Limited HUD ([link](https://www.nexusmods.com/cyberpunk2077/mods/2592)).
+- Updated Loot Icons Extension Light ([link](https://www.nexusmods.com/cyberpunk2077/mods/16386)).
+- Updated Minimap Widgets ([link](https://www.nexusmods.com/cyberpunk2077/mods/17477)).
+- Updated Named Saves ([link](https://www.nexusmods.com/cyberpunk2077/mods/4521)).
+- Updated Quickhack Loadouts ([link](https://www.nexusmods.com/cyberpunk2077/mods/11682)).
+- Updated Real Vendor Names ([link](https://www.nexusmods.com/cyberpunk2077/mods/4941)).
+- Updated Revised Backpack ([link](https://www.nexusmods.com/cyberpunk2077/mods/17642)).
+- Updated Weapon Skin Icons ([link](https://www.nexusmods.com/cyberpunk2077/mods/35480)).
+
+#### Visuals
+- Added Immersive Injection Marks - Fading Injector Scars ([link](https://www.nexusmods.com/cyberpunk2077/mods/39039)): the injection marks from Vik's clinic fade over a few days.
+- Added Improved Vehicle Glass Destruction Effects ([link](https://www.nexusmods.com/cyberpunk2077/mods/17837)).
+- Added Lanterns Reworked ([link](https://www.nexusmods.com/cyberpunk2077/mods/39650)): new paper lantern textures.
+- Added Lipstick Enhancer ([link](https://www.nexusmods.com/cyberpunk2077/mods/37990)): base game lipsticks follow the shape of the lips properly.
+- Added Meredith Stout - Enhanced Body ([link](https://www.nexusmods.com/cyberpunk2077/mods/37097)): a unique body for Meredith Stout.
+- Updated Better Sleeves ([link](https://www.nexusmods.com/cyberpunk2077/mods/10319)).
+- Updated Blur Begone (Clear Materials with Refraction) ([link](https://www.nexusmods.com/cyberpunk2077/mods/8105)).
+- Updated Classic Cigarettes HD Vanilla Like (Black filter) ([link](https://www.nexusmods.com/cyberpunk2077/mods/12838)).
+- Updated Crowd Variety Restored ([link](https://www.nexusmods.com/cyberpunk2077/mods/34908)).
+- Updated Equipment-EX ([link](https://www.nexusmods.com/cyberpunk2077/mods/6945)).
+- Updated General Shadows Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/20405)).
+- Updated LUT Switcher 3 - Core ([link](https://www.nexusmods.com/cyberpunk2077/mods/16310)).
+- Updated Local Shadows Flickering Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/37646)).
+- Updated Nova City 2 (Custom Weather and Lighting - Exposure Overhaul) ([link](https://www.nexusmods.com/cyberpunk2077/mods/12490)).
+- Updated Ray Traced Lighting Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/29720)).
+- Updated ReFRACT ([link](https://www.nexusmods.com/cyberpunk2077/mods/34858)).
+- Updated The Nullifier ([link](https://www.nexusmods.com/cyberpunk2077/mods/23091)).
+- Updated Torrent ([link](https://www.nexusmods.com/cyberpunk2077/mods/37031)): now with its own water too. Low-End uses lighter water settings, High-End turns off pool refraction to stop dark specks in path tracing.
+
+#### Performance
+- Updated Ultra Plus ([link](https://www.nexusmods.com/cyberpunk2077/mods/10490)).
+
+#### Fixes & QoL
+- Removed Air Traffic Dupe Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/31304)): replaced by Immersive Air Traffic and Air Traffic Fix.
+- Removed Don't Hide Stamina Bar on Holster (Bug Fix) ([link](https://www.nexusmods.com/cyberpunk2077/mods/9448)): built into Status Effect HUD Unlocked.
+- Removed Effects Rendering Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/19258)): merged into Visual Effects Fixes.
+- Removed Enemies Dodging Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/17923)): merged into NPC Actions Fixes.
+- Removed Horizon Sandstorm Flickering Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/19142)): merged into Visual Effects Fixes.
+- Removed Particles Flickering Fix (Watson) ([link](https://www.nexusmods.com/cyberpunk2077/mods/16196)): merged into Visual Effects Fixes.
+- Added Air Traffic Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/38677)): AVs come back after The Pickup and Watson keeps its air traffic.
+- Added Airdrop Crash Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/38301)): stops Dogtown airdrops freezing or crashing the game.
+- Added Airdrops ([link](https://www.nexusmods.com/cyberpunk2077/mods/21836)): navigation and hints for Dogtown airdrops, plus bug fixes.
+- Added Ariadne Crate Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/41020)): empty reward crates no longer pile up in V's apartment.
+- Added Bonus Damage Against High Threat Enemies Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/29117)): that bonus now works on Pride, Prejudice, Malorian and Jinchu-maru.
+- Added Broken Screens And Signs Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/38993)): about 1,700 dead screens and signs show their text again.
+- Added Clothing Shadows Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/39031)): the 2.5 clothes cast proper shadows.
+- Added Consistent Pax Mod ([link](https://www.nexusmods.com/cyberpunk2077/mods/29406)): the Pax mod knocks targets out instead of killing them.
+- Added Consistent Pax Mod - Non Lethal Kill Unconscious Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/29406)).
+- Added Cyberware Damage Bonus Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/39119)): headshot, stealth and ricochet damage rolled on cyberware now actually count.
+- Added Deadeye And Optical Camo Crash Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/41202)): stops Deadeye and grappling with Optical Camo freezing or crashing the game.
+- Added Door Fix for The Man Who Killed Jason Foreman ([link](https://www.nexusmods.com/cyberpunk2077/mods/39110)): the motel doors open again.
+- Added Firestarter Escape Scene Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/41215)): Barghest soldiers shoot at your car during the escape with Reed.
+- Added Footstep Sounds Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/39753)): wet mud and rustling trash footsteps for V and NPCs.
+- Added Grenade Trajectory Preview Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/40560)): the grenade preview line ends where the grenade really goes off.
+- Added Heist Escape - Pedantic Correction ([link](https://www.nexusmods.com/cyberpunk2077/mods/40197)): small fixes to the Heist escape.
+- Added Highway H10 Rework ([link](https://www.nexusmods.com/cyberpunk2077/mods/21424)): the highway next to Megabuilding H10, reworked to look like the 2018 gameplay demo.
+- Added Immersive Air Traffic ([link](https://www.nexusmods.com/cyberpunk2077/mods/39414)): more AVs in the sky, in stacked lanes with mixed speeds and looks.
+- Added Immersive Audio Volume ([link](https://www.nexusmods.com/cyberpunk2077/mods/37767)): 31 extra volume sliders for voices, guns, cars, TVs and more.
+- Added Loot Icon Fix - Corpses ([link](https://www.nexusmods.com/cyberpunk2077/mods/39760)): bodies keep their loot icon after loading or walking away.
+- Added Loot Icon Fix - Range ([link](https://www.nexusmods.com/cyberpunk2077/mods/39760)): top-rarity loot shows its icon from far away.
+- Added MedCenter Tunnel Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/39154)): fixes the clipping and see-through textures in the tunnel under the MedCenter.
+- Added Miscellaneous Shard Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/39648)): typo fixes in a few shards.
+- Added Missing Badlands Perk Shard fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/37749)): the Rocky Ridge perk shard always spawns.
+- Added Scope And Sight Alignment Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/39429)): scopes and iron sights line up properly.
+- Added Shooting Stamina Cost Reduction Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/26945)): stamina cost reduction for shooting can reach 100% like melee.
+- Added Unhide My Mod Slot ([link](https://www.nexusmods.com/cyberpunk2077/mods/27130)): weapons get the full number of mod slots they should have.
+- Added Vehicle scanner swaps to third person fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/38841)): scanning from the rear camera no longer drops you into third person.
+- Added Visual Effects Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/35461)): replaces Effects Rendering Fix, Horizon Sandstorm Flickering Fix and Particles Flickering Fix (Watson), merged by their author.
+- Added Walk Counts As Crouch Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/41008)): walking no longer triggers crouch perks.
+- Added Wrecked Car Lights Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/40916)): burnt and abandoned cars no longer have glowing dashboards and blinking lights.
+- Updated Advanced Crash Reporter ([link](https://www.nexusmods.com/cyberpunk2077/mods/34403)).
+- Updated Allow Highest AI LOD ([link](https://www.nexusmods.com/cyberpunk2077/mods/16720)).
+- Updated Better Quality Sort V2 ([link](https://www.nexusmods.com/cyberpunk2077/mods/20267)).
+- Updated Dual Wielding Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/36738)).
+- Updated Immersion Patch - Cyberpunk Story Quest Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/29152)).
+- Updated Immersive Night City Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/20588)).
+- Updated Leaky Interiors Fixed ([link](https://www.nexusmods.com/cyberpunk2077/mods/29002)).
+- Updated Looting QoL ([link](https://www.nexusmods.com/cyberpunk2077/mods/14730)).
+- Updated Map Waypoint Bug Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/32175)).
+- Updated NPC Actions Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/16720)): now includes Enemies Dodging Fix.
+- Updated NPC Status Effect Indicator Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/31901)).
+- Updated Perks And Skills Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/37252)).
+- Updated Radioport Fixes ([link](https://www.nexusmods.com/cyberpunk2077/mods/33838)).
+- Updated Second Heart Resurrect Fix ([link](https://www.nexusmods.com/cyberpunk2077/mods/32242)).
+- Updated Smartphone ([link](https://www.nexusmods.com/cyberpunk2077/mods/34488)).
+- Updated Untrack Quest Ultimate - No Main Quest re-tracking - No leftovers ([link](https://www.nexusmods.com/cyberpunk2077/mods/6328)).
+
+#### Framework
+- Added Extra Stats - Redscript Utility ([link](https://www.nexusmods.com/cyberpunk2077/mods/29404)).
+- Updated ArchiveXL ([link](https://www.nexusmods.com/cyberpunk2077/mods/4198)).
+- Updated AudioXL ([link](https://www.nexusmods.com/cyberpunk2077/mods/33442)).
+- Updated Codeware ([link](https://www.nexusmods.com/cyberpunk2077/mods/7780)).
+- Updated DigitalVixen Core ([link](https://www.nexusmods.com/cyberpunk2077/mods/28390)).
+- Updated GetTenSO CORE ([link](https://www.nexusmods.com/cyberpunk2077/mods/35521)).
+- Updated Mod Configuration Menu ([link](https://www.nexusmods.com/cyberpunk2077/mods/31640)).
+- Updated Mod Settings ([link](https://www.nexusmods.com/cyberpunk2077/mods/4885)).
+- Updated PhotoMode-EX ([link](https://www.nexusmods.com/cyberpunk2077/mods/18839)).
+- Updated ReImagined ([link](https://www.nexusmods.com/cyberpunk2077/mods/25845)).
+- Updated RedData ([link](https://www.nexusmods.com/cyberpunk2077/mods/14139)).
+- Updated RedFileSystem ([link](https://www.nexusmods.com/cyberpunk2077/mods/13378)).
+- Updated RedFunctions ([link](https://www.nexusmods.com/cyberpunk2077/mods/32312)).
+- Updated RedLogger ([link](https://www.nexusmods.com/cyberpunk2077/mods/31920)).
+- Updated Redscript Configuration Framework ([link](https://www.nexusmods.com/cyberpunk2077/mods/30726)).
+- Updated TweakXL ([link](https://www.nexusmods.com/cyberpunk2077/mods/4197)).
+- Updated V Voice Framework ([link](https://www.nexusmods.com/cyberpunk2077/mods/30646)).
 
 <a id="133"></a>
 ## Version 1.3.3
